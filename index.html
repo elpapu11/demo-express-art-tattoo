@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Demo privada para una landing de Express Art Tattoo: tattoo, piercing, catálogo y cotización por WhatsApp.">
+  <meta property="og:title" content="Express Art Tattoo — Demo privada">
+  <meta property="og:description" content="Demo privada: tattoo, piercing, catálogo y cotización por WhatsApp.">
+  <meta property="og:type" content="website">
+  <title>Express Art Tattoo — Demo privada</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Botón flotante WhatsApp -->
+  <a href="https://wa.me/51910823280" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Cotizar por WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#" class="nav-logo">
+        <span class="logo-text">EXPRESS<span class="logo-accent"> ART</span></span>
+        <span class="logo-sub">TATTOO</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-menu" id="navMenu">
+        <a href="#hero" class="nav-link">Inicio</a>
+        <a href="#servicios" class="nav-link">Servicios</a>
+        <a href="#trabajos" class="nav-link">Trabajos</a>
+        <a href="#catalogo" class="nav-link">Catálogo</a>
+        <a href="#faq" class="nav-link">FAQ</a>
+        <a href="https://wa.me/51910823280" class="nav-cta" target="_blank" rel="noopener noreferrer">Cotizar</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- 1. HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <img src="assets/images/tattoo-dragon.jpg" alt="Tattoo de dragon de Express Art Tattoo" class="hero-img" loading="eager">
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="container hero-content">
+      <div class="hero-badge">Tattoo & Piercing</div>
+      <h1 class="hero-title">
+        <span class="title-line">EXPRESS</span>
+        <span class="title-line accent">ART TATTOO</span>
+      </h1>
+      <p class="hero-subtitle">Trabajos personalizados, catálogo de piercings y cotización directa por WhatsApp.</p>
+      <div class="hero-ctas">
+        <a href="https://wa.me/51910823280" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Cotizar por WhatsApp
+        </a>
+        <a href="#trabajos" class="btn btn-secondary">Ver trabajos</a>
+        <a href="#catalogo" class="btn btn-outline">Ver catálogo piercing</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span class="scroll-line"></span>
+    </div>
+  </section>
+
+  <!-- 2. DOS CAMINOS -->
+  <section class="servicios" id="servicios">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Nuestros servicios</span>
+        <h2 class="section-title">Elige tu camino</h2>
+      </div>
+      <div class="cards-grid">
+        <div class="service-card tattoo-card">
+          <div class="card-img">
+            <img src="assets/images/tattoo-eye-rose.jpg" alt="Tattoo personalizado" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>Tattoo</h3>
+            <p>Cotiza tu idea, comparte referencias y agenda tu próxima pieza.</p>
+            <a href="https://wa.me/51910823280?text=Hola%20Express%20Art%20Tattoo%2C%20quiero%20cotizar%20un%20tattoo.%20Mi%20idea%20es%3A" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Cotizar tattoo</a>
+          </div>
+        </div>
+        <div class="service-card piercing-card">
+          <div class="card-img">
+            <img src="assets/images/piercing-ear-industrial.jpg" alt="Piercing Express Art Tattoo" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>Piercing</h3>
+            <p>Explora productos destacados, consulta disponibilidad y agenda tu perforación.</p>
+            <a href="#catalogo" class="btn btn-primary">Ver catálogo</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. TATTOO TRABAJOS -->
+  <section class="trabajos" id="trabajos">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Galería</span>
+        <h2 class="section-title">Trabajos seleccionados</h2>
+        <p class="section-desc">Cada pieza es única. Cotiza tu idea y lleva tu próximo tattoo a la realidad.</p>
+      </div>
+      <div class="gallery">
+        <div class="gallery-item large">
+          <img src="assets/images/tattoo-angel-blessed.jpg" alt="Trabajo personalizado" loading="lazy">
+          <div class="gallery-overlay">
+            <span class="gallery-caption">Trabajo personalizado</span>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img src="assets/images/tattoo-greek-statue.jpg" alt="Diseño a medida" loading="lazy">
+          <div class="gallery-overlay">
+            <span class="gallery-caption">Diseño a medida</span>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img src="assets/images/tattoo-angel-wings.jpg" alt="Pieza seleccionada" loading="lazy">
+          <div class="gallery-overlay">
+            <span class="gallery-caption">Pieza seleccionada</span>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img src="assets/images/tattoo-wolf.jpg" alt="Cotiza tu idea" loading="lazy">
+          <div class="gallery-overlay">
+            <span class="gallery-caption">Cotiza tu idea</span>
+          </div>
+        </div>
+        <div class="gallery-item large">
+          <img src="assets/images/tattoo-dragon.jpg" alt="Diseño a medida" loading="lazy">
+          <div class="gallery-overlay">
+            <span class="gallery-caption">Diseño a medida</span>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img src="assets/images/tattoo-dog-portrait.jpg" alt="Trabajo personalizado" loading="lazy">
+          <div class="gallery-overlay">
+            <span class="gallery-caption">Trabajo personalizado</span>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img src="assets/images/tattoo-cartoon.jpg" alt="Tu próxima pieza empieza aquí" loading="lazy">
+          <div class="gallery-overlay">
+            <span class="gallery-caption">Tu próxima pieza empieza aquí</span>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img src="assets/images/tattoo-mask-woman.jpg" alt="Pieza seleccionada" loading="lazy">
+          <div class="gallery-overlay">
+            <span class="gallery-caption">Pieza seleccionada</span>
+          </div>
+        </div>
+      </div>
+      <div class="gallery-cta">
+        <a href="https://wa.me/51910823280?text=Hola%20Express%20Art%20Tattoo%2C%20quiero%20cotizar%20un%20tattoo.%20Mi%20idea%20es%3A" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Cotizar tu tattoo
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. CÓMO COTIZAR TU TATTOO -->
+  <section class="proceso" id="proceso">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Proceso simple</span>
+        <h2 class="section-title">¿Cómo cotizar tu tattoo?</h2>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="step-num">1</div>
+          <h3>Envíanos tu idea</h3>
+          <p>Cuéntanos qué diseño tienes en mente.</p>
+        </div>
+        <div class="step-arrow" aria-hidden="true">→</div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <h3>Comparte referencias</h3>
+          <p>Envía fotos, estilos o inspiración.</p>
+        </div>
+        <div class="step-arrow" aria-hidden="true">→</div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <h3>Zona y tamaño</h3>
+          <p>Indica dónde y qué dimensiones.</p>
+        </div>
+        <div class="step-arrow" aria-hidden="true">→</div>
+        <div class="step">
+          <div class="step-num">4</div>
+          <h3>Coordinamos</h3>
+          <p>Te orientamos por WhatsApp.</p>
+        </div>
+        <div class="step-arrow" aria-hidden="true">→</div>
+        <div class="step">
+          <div class="step-num">5</div>
+          <h3>Agenda tu cita</h3>
+          <p>Reservamos tu fecha.</p>
+        </div>
+      </div>
+      <p class="proceso-note">No necesitas tener todo decidido. Envíanos tu idea, una referencia o el estilo que te gusta y te orientamos por WhatsApp.</p>
+      <div class="proceso-cta">
+        <a href="https://wa.me/51910823280?text=Hola%20Express%20Art%20Tattoo%2C%20quiero%20cotizar%20un%20tattoo.%20Mi%20idea%20es%3A" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Cotizar tattoo
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. CATÁLOGO PIERCING -->
+  <section class="catalogo" id="catalogo">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Catálogo piercing</span>
+        <h2 class="section-title">Productos destacados</h2>
+      </div>
+      <div class="catalogo-banner">
+        <span class="banner-icon">✦</span>
+        <p>Productos seleccionados · <strong>Perforación GRATIS incluida</strong></p>
+        <span class="banner-icon">✦</span>
+      </div>
+      <div class="product-grid">
+        <div class="product-card">
+          <div class="product-img">
+            <img src="assets/images/piercing-cluster-azul.jpg" alt="Cluster dorado con zirconias" loading="lazy">
+            <span class="product-badge">Incluye perf.</span>
+          </div>
+          <div class="product-info">
+            <h3>Cluster dorado con zirconias</h3>
+            <p class="product-price">S/150 <span>c/u</span></p>
+            <a href="https://wa.me/51910823280?text=Hola%20Express%20Art%20Tattoo%2C%20quiero%20consultar%20por%20el%20piercing%20Cluster%20dorado%20con%20zirconias%20de%20S%2F150." class="btn btn-catalogo" target="_blank" rel="noopener noreferrer">Consultar este piercing</a>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="product-img">
+            <img src="assets/images/piercing-mariposa.jpg" alt="Top de mariposa con zirconias blancas" loading="lazy">
+            <span class="product-badge">Incluye perf.</span>
+          </div>
+          <div class="product-info">
+            <h3>Top de mariposa con zirconias blancas</h3>
+            <p class="product-price">S/150 <span>c/u</span></p>
+            <a href="https://wa.me/51910823280?text=Hola%20Express%20Art%20Tattoo%2C%20quiero%20consultar%20por%20el%20piercing%20Top%20de%20mariposa%20con%20zirconias%20blancas%20de%20S%2F150." class="btn btn-catalogo" target="_blank" rel="noopener noreferrer">Consultar este piercing</a>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="product-img">
+            <img src="assets/images/piercing-cluster-azul.jpg" alt="Marquesa con zirconias azules" loading="lazy">
+            <span class="product-badge">Incluye perf.</span>
+          </div>
+          <div class="product-info">
+            <h3>Marquesa con zirconias azules</h3>
+            <p class="product-price">S/150 <span>c/u</span></p>
+            <a href="https://wa.me/51910823280?text=Hola%20Express%20Art%20Tattoo%2C%20quiero%20consultar%20por%20el%20piercing%20Marquesa%20con%20zirconias%20azules%20de%20S%2F150." class="btn btn-catalogo" target="_blank" rel="noopener noreferrer">Consultar este piercing</a>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="product-img">
+            <img src="assets/images/piercing-cluster-azul.jpg" alt="Triquel con zirconias azules" loading="lazy">
+            <span class="product-badge">Incluye perf.</span>
+          </div>
+          <div class="product-info">
+            <h3>Triquel con zirconias azules</h3>
+            <p class="product-price">S/150 <span>c/u</span></p>
+            <a href="https://wa.me/51910823280?text=Hola%20Express%20Art%20Tattoo%2C%20quiero%20consultar%20por%20el%20piercing%20Triquel%20con%20zirconias%20azules%20de%20S%2F150." class="btn btn-catalogo" target="_blank" rel="noopener noreferrer">Consultar este piercing</a>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="product-img">
+            <img src="assets/images/piercing-rayo-rosa.jpg" alt="Top de rayo con zirconias rosas" loading="lazy">
+            <span class="product-badge">Incluye perf.</span>
+          </div>
+          <div class="product-info">
+            <h3>Top de rayo con zirconias rosas</h3>
+            <p class="product-price">S/150 <span>c/u</span></p>
+            <a href="https://wa.me/51910823280?text=Hola%20Express%20Art%20Tattoo%2C%20quiero%20consultar%20por%20el%20piercing%20Top%20de%20rayo%20con%20zirconias%20rosas%20de%20S%2F150." class="btn btn-catalogo" target="_blank" rel="noopener noreferrer">Consultar este piercing</a>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="product-img">
+            <img src="assets/images/piercing-navel-opal.jpg" alt="Navel de zirconia rosa" loading="lazy">
+            <span class="product-badge">Incluye perf.</span>
+          </div>
+          <div class="product-info">
+            <h3>Navel de zirconia rosa</h3>
+            <p class="product-price">S/150 <span>c/u</span></p>
+            <a href="https://wa.me/51910823280?text=Hola%20Express%20Art%20Tattoo%2C%20quiero%20consultar%20por%20el%20piercing%20Navel%20de%20zirconia%20rosa%20de%20S%2F150." class="btn btn-catalogo" target="_blank" rel="noopener noreferrer">Consultar este piercing</a>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="product-img">
+            <img src="assets/images/piercing-rainbow.jpg" alt="Top rainbow ópalos" loading="lazy">
+            <span class="product-badge">Incluye perf.</span>
+          </div>
+          <div class="product-info">
+            <h3>Top rainbow ópalos</h3>
+            <p class="product-price">S/150 <span>c/u</span></p>
+            <a href="https://wa.me/51910823280?text=Hola%20Express%20Art%20Tattoo%2C%20quiero%20consultar%20por%20el%20piercing%20Top%20rainbow%20%C3%B3palos%20de%20S%2F150." class="btn btn-catalogo" target="_blank" rel="noopener noreferrer">Consultar este piercing</a>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="product-img">
+            <img src="assets/images/piercing-opal-tornasol.jpg" alt="Top de ópalo tornasol" loading="lazy">
+            <span class="product-badge">Incluye perf.</span>
+          </div>
+          <div class="product-info">
+            <h3>Top de ópalo tornasol</h3>
+            <p class="product-price">S/150 <span>c/u</span></p>
+            <a href="https://wa.me/51910823280?text=Hola%20Express%20Art%20Tattoo%2C%20quiero%20consultar%20por%20el%20piercing%20Top%20de%20%C3%B3palo%20tornasol%20de%20S%2F150." class="btn btn-catalogo" target="_blank" rel="noopener noreferrer">Consultar este piercing</a>
+          </div>
+        </div>
+      </div>
+      <p class="catalogo-note">Precios y disponibilidad sujetos a confirmación por WhatsApp.</p>
+    </div>
+  </section>
+
+  <!-- 6. CATÁLOGO COMPLETO -->
+  <section class="catalogo-completo" id="catalogo-completo">
+    <div class="container">
+      <div class="banner-cta">
+        <h2>¿Quieres ver más modelos?</h2>
+        <p>Estos son algunos productos destacados. Consulta disponibilidad, nuevos modelos y catálogo completo por WhatsApp.</p>
+        <a href="https://wa.me/51910823280?text=Hola%20Express%20Art%20Tattoo%2C%20quiero%20consultar%20el%20cat%C3%A1logo%20completo%20de%20piercings." class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Consultar catálogo completo
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. PROMOS -->
+  <section class="promos" id="promos">
+    <div class="container">
+      <div class="promo-banner">
+        <span class="promo-sticker">PROMOS ACTIVAS</span>
+        <h2>Consulta nuestras promociones</h2>
+        <p>Las promociones pueden cambiar según disponibilidad. Escríbenos para confirmar productos, precios y condiciones.</p>
+        <a href="https://wa.me/51910823280?text=Hola%20Express%20Art%20Tattoo%2C%20quiero%20consultar%20por%20promos%20activas." class="btn btn-light" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Consultar promos
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. UBICACIÓN -->
+  <section class="ubicacion" id="ubicacion">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Encuéntranos</span>
+        <h2 class="section-title">San Miguel, Lima</h2>
+      </div>
+      <div class="ubicacion-card">
+        <div class="ubicacion-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        </div>
+        <p class="ubicacion-text">Estamos en <strong>San Miguel, Lima</strong>. Escríbenos antes de venir para confirmar atención, disponibilidad y ubicación.</p>
+        <p class="ubicacion-note">Ubicación exacta pendiente de validación.</p>
+        <a href="https://wa.me/51910823280?text=Hola%20Express%20Art%20Tattoo%2C%20quiero%20confirmar%20ubicación%20y%20horario%20antes%20de%20venir." class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Escribir antes de venir
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. FAQ -->
+  <section class="faq" id="faq">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Preguntas frecuentes</span>
+        <h2 class="section-title">Resolvemos tus dudas</h2>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>¿Cómo cotizo un tattoo?</summary>
+          <div class="faq-answer">
+            <p>Escríbenos por WhatsApp con tu idea, referencias, zona del cuerpo y tamaño aproximado. Te orientamos y damos un presupuesto.</p>
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary>¿Qué debo enviar por WhatsApp?</summary>
+          <div class="faq-answer">
+            <p>Envía tu idea, fotos de referencia, el estilo que te gusta y la zona donde quieres el tattoo.</p>
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary>¿Puedo llevar una referencia?</summary>
+          <div class="faq-answer">
+            <p>Sí, puedes enviar imágenes de referencia. El artista creará un diseño adaptado a tu idea.</p>
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary>¿Cómo consulto por un piercing del catálogo?</summary>
+          <div class="faq-answer">
+            <p>Toca el botón "Consultar este piercing" en cualquier producto. Te abrirá WhatsApp con el mensaje listo.</p>
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary>¿La perforación gratis aplica a todos los productos?</summary>
+          <div class="faq-answer">
+            <p>Los productos destacados incluyen perforación gratis. Confirma disponibilidad y condiciones por WhatsApp.</p>
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary>¿Dónde están ubicados?</summary>
+          <div class="faq-answer">
+            <p>Estamos en San Miguel, Lima. Escríbenos para confirmar la ubicación exacta.</p>
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary>¿Cómo confirmo mi cita?</summary>
+          <div class="faq-answer">
+            <p>Todas las citas se confirman directamente por WhatsApp.</p>
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary>¿Los precios están actualizados?</summary>
+          <div class="faq-answer">
+            <p>Los precios son referenciales. Confirma precios y disponibilidad actualizados por WhatsApp.</p>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10. CTA FINAL -->
+  <section class="cta-final" id="cta-final">
+    <div class="container">
+      <div class="cta-final-content">
+        <h2 class="cta-final-title">Tu próxima pieza o piercing empieza con una consulta.</h2>
+        <p class="cta-final-sub">Revisa trabajos, explora productos destacados y escríbenos por WhatsApp.</p>
+        <div class="cta-final-buttons">
+          <a href="https://wa.me/51910823280?text=Hola%20Express%20Art%20Tattoo%2C%20quiero%20cotizar%20un%20tattoo.%20Mi%20idea%20es%3A" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            Cotizar tattoo
+          </a>
+          <a href="https://wa.me/51910823280?text=Hola%20Express%20Art%20Tattoo%2C%20quiero%20consultar%20por%20piercing." class="btn btn-secondary" target="_blank" rel="noopener noreferrer">Consultar piercing</a>
+          <a href="https://www.instagram.com/express_art_tattoo/" class="btn btn-outline" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+            Abrir Instagram
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p class="footer-disclaimer"><strong>Demo no oficial.</strong> Imágenes usadas solo como referencia visual para propuesta privada. En producción se usarán únicamente fotos, textos y datos autorizados por Express Art Tattoo.</p>
+      <p class="footer-note">Precios y disponibilidad sujetos a confirmación. Ubicación exacta pendiente de validación.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
